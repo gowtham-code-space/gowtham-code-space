@@ -1,20 +1,30 @@
 name: Contribution snake
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+concurrency:
+  group: contribution-snake
 permissions:
-  contents: write
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#e0a526&color_dots=#ebedf0,#a8d08d,#6fa53a,#5d8731,#3b5a1f
-      - uses: crazy-max/ghaction-github-pages@v4
+            dist/github-contribution-grid-snake.svg?color_snake=#b16a12&color_dots=#ebedf0,#a8d08d,#6fa53a,#5d8731,#3b5a1f
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffd56a&color_dots=#20293c,#355d44,#52863c,#83b94a,#b9e56c
+      - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
