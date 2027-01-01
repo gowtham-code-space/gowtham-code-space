@@ -1,0 +1,25 @@
+.motion-walk,.motion-swim,.motion-hover,.motion-fly,.turn-around,.particle {
+  animation-duration:var(--time);animation-delay:var(--phase);animation-iteration-count:infinite;
+}
+.motion-walk {animation-name:roam;animation-timing-function:ease-in-out}
+.motion-swim,.motion-hover {animation-name:drift;animation-timing-function:ease-in-out}
+.motion-fly {animation-name:flight;animation-timing-function:ease-in-out}
+.turn-around {animation-name:turn-around;animation-timing-function:steps(1,end)}
+.film {animation:film var(--period) steps(var(--frames),end) infinite}
+.shell-open {animation:open-shell 8s steps(1,end) infinite}
+.shell-closed {animation:closed-shell 8s steps(1,end) infinite}
+.particle {animation-name:mote;animation-timing-function:linear}
+.glimmer {animation:lamplight 3.7s ease-in-out infinite alternate}
+@keyframes roam {0%,5%,95%,100%{transform:translate(0,0)}45%,55%{transform:translate(var(--dx),var(--dy))}}
+@keyframes drift {0%,100%{transform:translate(0,0)}50%{transform:translate(var(--dx),var(--dy))}}
+@keyframes flight {0%,100%{transform:translate(0,0)}24%{transform:translate(calc(var(--dx)*.48),-11px)}50%{transform:translate(var(--dx),var(--dy))}76%{transform:translate(calc(var(--dx)*.52),7px)}}
+@keyframes turn-around {0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes film {to{transform:translateX(var(--travel))}}
+@keyframes open-shell {0%,70%,100%{opacity:0}32%{opacity:1}}
+@keyframes closed-shell {0%,70%,100%{opacity:1}32%{opacity:0}}
+@keyframes mote {0%{opacity:0}24%,68%{opacity:.65}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+@keyframes lamplight {from{opacity:.35}to{opacity:.9}}
+@media(prefers-reduced-motion:reduce) {
+  .motion-walk,.motion-swim,.motion-hover,.motion-fly,.turn-around,.film,.particle,.glimmer,.shell-open,.shell-closed{animation:none}
+  .shell-open{opacity:0}.particle{opacity:.4}
+}

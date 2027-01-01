@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>World gallery · Gowtham J</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <main class="gallery" aria-label="Minecraft world gallery">
+    <header>
+      <h1><svg viewBox="0 0 28 28" aria-hidden="true"><path d="m14 2 12 6-12 6L2 8Z" fill="#b8cba4"/><path d="m2 11 12 6 12-6v4l-12 6-12-6Z" fill="#8ea08b"/><path d="m2 18 12 6 12-6v3l-12 6-12-6Z" fill="#677c72"/></svg>World gallery</h1>
+      <a href="https://github.com/gowtham-code-space">GitHub profile <span aria-hidden="true">↗</span></a>
+    </header>
+    <section aria-roledescription="carousel" aria-label="Seven Minecraft worlds">
+      <div class="stage" role="img" tabindex="0" aria-label="World artwork. Use the left and right arrow keys to change scenes.">
+        <img class="poster" src="../assets/village-banner.svg" width="896" height="336" alt="Gowtham J above a Minecraft village">
+      </div>
+      <div class="interface" hidden>
+        <div class="caption">
+          <div class="scene-heading">
+            <span class="count"><b>01</b> / 07</span>
+            <h2>Village</h2>
+          </div>
+          <div class="controls">
+            <button class="play" type="button" aria-label="Pause autoplay" title="Pause autoplay"><span aria-hidden="true"></span></button>
+            <button class="prev" type="button" aria-label="Previous scene" title="Previous scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button class="next" type="button" aria-label="Next scene" title="Next scene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <nav class="thumbnails" aria-label="Choose a scene"></nav>
+      </div>
+      <p class="sr-only" aria-live="polite" id="announcement"></p>
+    </section>
+  </main>
+</body>
+</html>
