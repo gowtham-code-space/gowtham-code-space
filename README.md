@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://gowtham-code-space.github.io/gowtham-code-space/gallery/"><img src="assets/minecraft-pale-oak-hanging-sign-front.png" width="120" alt="Explore my worlds!"></a></p>
-
 <p align="center"><img src="assets/about-typing.svg" width="460" alt="Full-Stack Developer · Backend Developer · Cloud &amp; DevOps Enthusiast · Hackathon Team Player · Problem Solver"></p>
 
 ## <img src="assets/headings/about.svg" alt="About Me">
