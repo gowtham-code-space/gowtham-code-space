@@ -147,25 +147,28 @@ B.Tech AI &amp; ML student (graduating 2028, CGPA 8.33) with hands-on full-stack
   <img width="100%" src="https://raw.githubusercontent.com/gowtham-code-space/gowtham-code-space/output/github-contribution-grid-snake.svg" alt="Animated snake collecting Gowtham’s GitHub contributions">
 </picture>
 
-<p align="center">
-  <a href="https://open.spotify.com/track/1UNEuG9DYOWiikf00ayr52">
-    <picture>
-      <source media="(max-width: 640px)" srcset="assets/meme-song-mobile.svg">
-      <img src="assets/meme-song-desktop.svg" width="100%" alt="Code review, Nether edition. Me: &quot;It's a one-line change.&quot; The entire backend team joins the call. Now Playing on Spotify: Love Me Not by Ravyn Lenae">
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="19%" align="center" valign="middle"><a href="https://giphy.com/gifs/minecraft-pig-nether-piglin-kbb0RKJpfNwGxgxYMn"><img src="assets/nether-piglin.gif" width="150" alt="A group of Piglins in the Nether"></a></td>
+    <td width="37%" align="center" valign="middle"><img src="assets/nether-caption.svg" width="320" alt="Code review, Nether edition. Me: &quot;It's a one-line change.&quot; The entire backend team joins the call."></td>
+    <td width="44%" align="center" valign="middle"><a href="https://open.spotify.com/track/1UNEuG9DYOWiikf00ayr52"><img src="assets/now-playing.svg" width="380" alt="Now Playing on Spotify: Love Me Not by Ravyn Lenae"></a></td>
+  </tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## <img src="assets/headings/outside-tech.svg" alt="Outside Tech">
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/outside-tech-mobile.svg">
-    <img src="assets/outside-tech-desktop.svg" width="100%" alt="Beyond the world of code, I'm always finding something new to explore. Learning Spanish and Japanese, music, chess, art and craft, and Minecraft. Create | Crear | 創造">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle"><img src="assets/outside-tech.gif" width="100%" alt="Steve and his wolf fishing peacefully at sunset in Minecraft"></td>
+    <td width="58%" valign="middle">
+      <p><em>Beyond the world of code, I'm always finding something new to explore. Whether it's learning Spanish and Japanese, discovering music, planning my next move on a chessboard, or getting creative with art and craft, I enjoy experiences that challenge my thinking and spark my imagination. And sometimes, you'll simply find me wandering through Minecraft worlds, building things just for the fun of it.</em></p>
+      <p><em>Technology fuels my curiosity and gives me tools to bring ideas to life. But there's a whole world beyond the screen worth exploring, creating, and experiencing. After all, creativity doesn't belong to code alone.</em></p>
+      <p><strong>Create | Crear | 創造</strong></p>
+    </td>
+  </tr>
+</table>
 
 <!-- Village artwork credits: assets/village-sources.md · Static icons from https://skillicons.dev, https://simpleicons.org and https://iconify.design · Piglin GIF linked to its GIPHY source. -->
 
